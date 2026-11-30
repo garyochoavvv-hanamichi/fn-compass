@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-30T09:51:04.788953+00:00",
+  "updatedAt": "2026-11-30T22:59:14.495370+00:00",
   "source": "Fortnite Competitive official schedule",
   "regionStatus": {
-    "NAC": "fresh:7+recent:7",
-    "BR": "fresh:5+recent:9"
+    "NAC": "fallback:14 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)",
+    "BR": "fresh:8+recent:14"
   },
   "events": [
     {
@@ -44,6 +44,48 @@
       "platform": "MULTI",
       "start": "2026-11-30T08:00:00-05:00",
       "end": "2026-11-30T11:00:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S43_ZeroBuildSquadsTestCup?round=S43_ZeroBuildSquadsTestCup_Event1_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S43_ZeroBuildSquadsTestCup_BR"
+    },
+    {
+      "id": "07314c4ff6c66d",
+      "name": "Duos Reload Ranked Cup Battle Royale",
+      "region": "BR",
+      "format": "DUO",
+      "mode": "RELOAD",
+      "zeroBuild": false,
+      "platform": "MULTI",
+      "start": "2026-11-30T10:00:00-05:00",
+      "end": "2026-11-30T13:00:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S43_RankedCupReloadDuos?round=S43_RankedCupReloadDuos_Event5_BR",
+      "mapUrl": "https://fortnite.gg/?map=reload",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S43_RankedCupReloadDuos_BR"
+    },
+    {
+      "id": "b699fe1dbb30a7",
+      "name": "Duos Reload Ranked Cup Zero Build",
+      "region": "BR",
+      "format": "DUO",
+      "mode": "RELOAD",
+      "zeroBuild": true,
+      "platform": "MULTI",
+      "start": "2026-11-30T10:00:00-05:00",
+      "end": "2026-11-30T13:00:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S43_RankedCupReloadDuos_ZB?round=S43_RankedCupReloadDuos_ZB_Event5_BR",
+      "mapUrl": "https://fortnite.gg/?map=reload",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S43_RankedCupReloadDuos_ZB_BR"
+    },
+    {
+      "id": "cf89bd45e8e85b",
+      "name": "Zero Build Squads Test Cup",
+      "region": "BR",
+      "format": "SQUAD",
+      "mode": "BR",
+      "zeroBuild": true,
+      "platform": "MULTI",
+      "start": "2026-11-30T10:00:00-05:00",
+      "end": "2026-11-30T13:00:00-05:00",
       "sourceUrl": "https://www.fortnite.com/competitive/events/S43_ZeroBuildSquadsTestCup?round=S43_ZeroBuildSquadsTestCup_Event1_BR",
       "mapUrl": "https://fortnite.gg/",
       "trackerUrl": "https://fortnitetracker.com/events/epicgames_S43_ZeroBuildSquadsTestCup_BR"
@@ -231,6 +273,62 @@
       "trackerUrl": "https://fortnitetracker.com/events/epicgames_S43_RankedCupSolo_BR"
     },
     {
+      "id": "9b6633f9f52360",
+      "name": "Mobile Test Cup",
+      "region": "BR",
+      "format": "SOLO",
+      "mode": "BR",
+      "zeroBuild": true,
+      "platform": "MOBILE",
+      "start": "2026-12-01T09:00:00-05:00",
+      "end": "2026-12-01T10:30:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S43_MobileZeroBuildTestCupAll?round=S43_MobileZeroBuildTestCupAll_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S43_MobileZeroBuildTestCupAll_BR"
+    },
+    {
+      "id": "265dd5b1a42a3c",
+      "name": "Fortnite Performance Evaluation",
+      "region": "BR",
+      "format": "TRIO",
+      "mode": "BR",
+      "zeroBuild": false,
+      "platform": "MULTI",
+      "start": "2026-12-01T10:00:00-05:00",
+      "end": "2026-12-01T12:00:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S43_PerformanceEvaluationTrios?round=S43_PerformanceEvaluationAll_Event1Round1_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S43_PerformanceEvaluationTrios_BR"
+    },
+    {
+      "id": "916dd32589c647",
+      "name": "Solo Ranked Cup Zero Build",
+      "region": "BR",
+      "format": "SOLO",
+      "mode": "BR",
+      "zeroBuild": true,
+      "platform": "MULTI",
+      "start": "2026-12-01T10:00:00-05:00",
+      "end": "2026-12-01T13:00:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S43_RankedCupSolo_ZB?round=S43_RankedCupSolo_ZB_Event5_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S43_RankedCupSolo_ZB_BR"
+    },
+    {
+      "id": "11b6c48304da73",
+      "name": "Solo Ranked Cup Battle Royale",
+      "region": "BR",
+      "format": "SOLO",
+      "mode": "BR",
+      "zeroBuild": false,
+      "platform": "MULTI",
+      "start": "2026-12-01T10:00:00-05:00",
+      "end": "2026-12-01T13:00:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S43_RankedCupSolo?round=S43_RankedCupSolo_Event5_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S43_RankedCupSolo_BR"
+    },
+    {
       "id": "4b311310786d37",
       "name": "Solo Ranked Cup Zero Build",
       "region": "NAC",
@@ -285,6 +383,20 @@
       "sourceUrl": "https://www.fortnite.com/competitive/events/S43_RankedCupSolo?round=S43_RankedCupSolo_Event5_BR",
       "mapUrl": "https://fortnite.gg/",
       "trackerUrl": "https://fortnitetracker.com/events/epicgames_S43_RankedCupSolo_BR"
+    },
+    {
+      "id": "e0757d9d16e0c4",
+      "name": "Fortnite Performance Evaluation",
+      "region": "BR",
+      "format": "TRIO",
+      "mode": "BR",
+      "zeroBuild": false,
+      "platform": "MULTI",
+      "start": "2026-12-01T13:00:00-05:00",
+      "end": "2026-12-01T15:00:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S43_PerformanceEvaluationTrios?round=S43_PerformanceEvaluationAll_Event1Round2_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S43_PerformanceEvaluationTrios_BR"
     },
     {
       "id": "38f37a6425c857",
