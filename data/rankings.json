@@ -1,5 +1,54 @@
 {
-  "updatedAt": "2026-12-07T09:50:38.112249+00:00",
+  "updatedAt": "2026-12-07T23:25:47.612130+00:00",
   "source": "Fortnite Tracker public event leaderboards",
-  "events": {}
+  "events": {
+    "eafa4afdd344ee": {
+      "eventId": "eafa4afdd344ee",
+      "name": "Solo Ranked Cup Zero Build",
+      "region": "BR",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_RankedCupSolo_ZB_BR",
+      "window": "S44_RankedCupSolo_ZB_Event1_BR",
+      "eventStart": "2026-12-07T16:00:00-05:00",
+      "eventEnd": "2026-12-07T19:00:00-05:00",
+      "updatedAt": "2026-12-07T23:25:44.729664+00:00",
+      "status": "empty",
+      "participants": null,
+      "trackerUpdated": null,
+      "cutoffs": [],
+      "rows": [],
+      "lastError": null
+    },
+    "58415fa2797d4d": {
+      "eventId": "58415fa2797d4d",
+      "name": "Solo Ranked Cup Battle Royale",
+      "region": "BR",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_RankedCupSolo_BR",
+      "window": "S44_RankedCupSolo_Event1_BR",
+      "eventStart": "2026-12-07T16:00:00-05:00",
+      "eventEnd": "2026-12-07T19:00:00-05:00",
+      "updatedAt": "2026-12-07T23:25:44.115199+00:00",
+      "status": "empty",
+      "participants": null,
+      "trackerUpdated": null,
+      "cutoffs": [],
+      "rows": [],
+      "lastError": null
+    },
+    "01db440f9373be": {
+      "eventId": "01db440f9373be",
+      "name": "Trios Cash Cup Battle Royale",
+      "region": "BR",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_TriosCashCup_BR",
+      "window": "S44_TriosCashCup_Event1Round1_BR",
+      "eventStart": "2026-12-07T16:00:00-05:00",
+      "eventEnd": "2026-12-07T19:00:00-05:00",
+      "updatedAt": "2026-12-07T23:25:47.612064+00:00",
+      "status": "empty",
+      "participants": null,
+      "trackerUpdated": null,
+      "cutoffs": [],
+      "rows": [],
+      "lastError": null
+    }
+  }
 }
