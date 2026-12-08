@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:27:45.997699+00:00",
+  "updatedAt": "2026-12-08T20:46:23.579341+00:00",
   "source": "Fortnite Tracker public event leaderboards",
   "events": {
     "eafa4afdd344ee": {
@@ -49,6 +49,54 @@
       "cutoffs": [],
       "rows": [],
       "lastError": null
+    },
+    "0a657e4c5c6fab": {
+      "eventId": "0a657e4c5c6fab",
+      "name": "Duos Reload Ranked Cup Battle Royale",
+      "region": "BR",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_RankedCupReloadDuos_BR",
+      "window": "S44_RankedCupReloadDuos_Event1_BR",
+      "eventStart": "2026-12-08T16:00:00-05:00",
+      "eventEnd": "2026-12-08T19:00:00-05:00",
+      "updatedAt": "2026-12-08T20:46:22.797813+00:00",
+      "status": "empty",
+      "participants": null,
+      "trackerUpdated": null,
+      "cutoffs": [],
+      "rows": [],
+      "lastError": "fresh: HTTPError: HTTP Error 401: Unauthorized"
+    },
+    "5350f4362b7fca": {
+      "eventId": "5350f4362b7fca",
+      "name": "Duos Reload Ranked Cup Zero Build",
+      "region": "BR",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_RankedCupReloadDuos_ZB_BR",
+      "window": "S44_RankedCupReloadDuos_ZB_Event1_BR",
+      "eventStart": "2026-12-08T16:00:00-05:00",
+      "eventEnd": "2026-12-08T19:00:00-05:00",
+      "updatedAt": "2026-12-08T20:46:23.579155+00:00",
+      "status": "empty",
+      "participants": null,
+      "trackerUpdated": null,
+      "cutoffs": [],
+      "rows": [],
+      "lastError": "fresh: HTTPError: HTTP Error 401: Unauthorized"
+    },
+    "c82f8ae4f615e0": {
+      "eventId": "c82f8ae4f615e0",
+      "name": "Duos Reload Cash Cup",
+      "region": "BR",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ReloadDuosCashCup_BR",
+      "window": "S44_ReloadDuosCashCup_Event1Round1_BR",
+      "eventStart": "2026-12-08T16:00:00-05:00",
+      "eventEnd": "2026-12-08T18:30:00-05:00",
+      "updatedAt": "2026-12-08T20:46:22.910299+00:00",
+      "status": "empty",
+      "participants": null,
+      "trackerUpdated": null,
+      "cutoffs": [],
+      "rows": [],
+      "lastError": "fresh: HTTPError: HTTP Error 401: Unauthorized"
     }
   }
 }

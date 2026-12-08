@@ -1,53 +1,11 @@
 {
-  "updatedAt": "2026-12-08T08:27:45.997117+00:00",
+  "updatedAt": "2026-12-08T20:46:22.667615+00:00",
   "source": "Fortnite Competitive official schedule",
   "regionStatus": {
-    "NAC": "fallback:0 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)",
-    "BR": "fresh:8+recent:12"
+    "NAC": "fallback:0 (proxy S39_RankedCupDuos: HTTPError: HTTP Error 401: Unauthorized | proxy S42_RankedCupSolo: HTTPError: HTTP Error 401: Unauthorized | proxy S36_RankedCupTrios: HTTPError: HTTP Error 401: Unauthorized | proxy S39_ReloadEliteSeriesFinal: HTTPError: HTTP Error 401: Unauthorized)",
+    "BR": "fallback:17 (proxy S39_RankedCupDuos: HTTPError: HTTP Error 401: Unauthorized | proxy S42_RankedCupSolo: HTTPError: HTTP Error 401: Unauthorized | proxy S36_RankedCupTrios: HTTPError: HTTP Error 401: Unauthorized | proxy S39_ReloadEliteSeriesFinal: HTTPError: HTTP Error 401: Unauthorized)"
   },
   "events": [
-    {
-      "id": "eafa4afdd344ee",
-      "name": "Solo Ranked Cup Zero Build",
-      "region": "BR",
-      "format": "SOLO",
-      "mode": "BR",
-      "zeroBuild": true,
-      "platform": "MULTI",
-      "start": "2026-12-07T16:00:00-05:00",
-      "end": "2026-12-07T19:00:00-05:00",
-      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_RankedCupSolo_ZB?round=S44_RankedCupSolo_ZB_Event1_BR",
-      "mapUrl": "https://fortnite.gg/",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_RankedCupSolo_ZB_BR"
-    },
-    {
-      "id": "58415fa2797d4d",
-      "name": "Solo Ranked Cup Battle Royale",
-      "region": "BR",
-      "format": "TRIO",
-      "mode": "BR",
-      "zeroBuild": false,
-      "platform": "MULTI",
-      "start": "2026-12-07T16:00:00-05:00",
-      "end": "2026-12-07T19:00:00-05:00",
-      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_RankedCupSolo?round=S44_RankedCupSolo_Event1_BR",
-      "mapUrl": "https://fortnite.gg/",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_RankedCupSolo_BR"
-    },
-    {
-      "id": "01db440f9373be",
-      "name": "Trios Cash Cup Battle Royale",
-      "region": "BR",
-      "format": "TRIO",
-      "mode": "BR",
-      "zeroBuild": false,
-      "platform": "MULTI",
-      "start": "2026-12-07T16:00:00-05:00",
-      "end": "2026-12-07T19:00:00-05:00",
-      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_TriosCashCup?round=S44_TriosCashCup_Event1Round1_BR",
-      "mapUrl": "https://fortnite.gg/",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_TriosCashCup_BR"
-    },
     {
       "id": "66a42c466226ab",
       "name": "Duos Reload Ranked Cup Battle Royale",
