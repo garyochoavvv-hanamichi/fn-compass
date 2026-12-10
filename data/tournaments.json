@@ -1,11 +1,53 @@
 {
-  "updatedAt": "2026-12-09T18:57:35.126548+00:00",
+  "updatedAt": "2026-12-10T08:09:08.564474+00:00",
   "source": "Fortnite Competitive official schedule",
   "regionStatus": {
     "NAC": "fallback:0 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)",
-    "BR": "fallback:11 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)"
+    "BR": "fresh:8+recent:11"
   },
   "events": [
+    {
+      "id": "93a4d678f0e9aa",
+      "name": "Post Malone Icon Mobile Cup",
+      "region": "BR",
+      "format": "SOLO",
+      "mode": "BR",
+      "zeroBuild": false,
+      "platform": "MOBILE",
+      "start": "2026-12-10T10:00:00-05:00",
+      "end": "2026-12-10T11:15:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_HotRanchCup_Mobile?round=S44_HotRanchCup_Mobile_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_HotRanchCup_Mobile_BR"
+    },
+    {
+      "id": "abd7ad0e967c0f",
+      "name": "Post Malone Icon Cup Battle Royale",
+      "region": "BR",
+      "format": "DUO",
+      "mode": "BR",
+      "zeroBuild": false,
+      "platform": "MULTI",
+      "start": "2026-12-10T11:00:00-05:00",
+      "end": "2026-12-10T13:30:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_HotRanchCup?round=S44_HotRanchCup_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_HotRanchCup_BR"
+    },
+    {
+      "id": "ec72261293deed",
+      "name": "Post Malone Icon Cup Zero Build",
+      "region": "BR",
+      "format": "DUO",
+      "mode": "BR",
+      "zeroBuild": true,
+      "platform": "MULTI",
+      "start": "2026-12-10T11:00:00-05:00",
+      "end": "2026-12-10T13:30:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_HotRanchCup_ZB?round=S44_HotRanchCup_ZB_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_HotRanchCup_ZB_BR"
+    },
     {
       "id": "e14dc8e7c010c1",
       "name": "Arenas Fight Night",
@@ -61,6 +103,48 @@
       "sourceUrl": "https://www.fortnite.com/competitive/events/S44_ChampionCateMeowdyFNCSCup?round=S44_ChampionCateMeowdyFNCSCup_BR",
       "mapUrl": "https://fortnite.gg/",
       "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ChampionCateMeowdyFNCSCup_BR"
+    },
+    {
+      "id": "4a7efffc18318a",
+      "name": "Champion Cate Meowdy FNCS Mobile Cup",
+      "region": "BR",
+      "format": "SOLO",
+      "mode": "BR",
+      "zeroBuild": false,
+      "platform": "MOBILE",
+      "start": "2026-12-12T10:00:00-05:00",
+      "end": "2026-12-12T11:15:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_ChampionCateMeowdyFNCSCup_Mobile?round=S44_ChampionCateMeowdyFNCSCup_Mobile_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ChampionCateMeowdyFNCSCup_Mobile_BR"
+    },
+    {
+      "id": "1e8e6c9cac0ddb",
+      "name": "Champion Cate Meowdy FNCS Cup Battle Royale",
+      "region": "BR",
+      "format": "TRIO",
+      "mode": "BR",
+      "zeroBuild": false,
+      "platform": "MULTI",
+      "start": "2026-12-12T11:00:00-05:00",
+      "end": "2026-12-12T14:00:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_ChampionCateMeowdyFNCSCup?round=S44_ChampionCateMeowdyFNCSCup_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ChampionCateMeowdyFNCSCup_BR"
+    },
+    {
+      "id": "cf6945eac12f03",
+      "name": "Champion Cate Meowdy FNCS Cup Zero Build",
+      "region": "BR",
+      "format": "TRIO",
+      "mode": "BR",
+      "zeroBuild": true,
+      "platform": "MULTI",
+      "start": "2026-12-12T11:00:00-05:00",
+      "end": "2026-12-12T14:00:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_ChampionCateMeowdyFNCSCup_ZB?round=S44_ChampionCateMeowdyFNCSCup_ZB_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ChampionCateMeowdyFNCSCup_ZB_BR"
     },
     {
       "id": "b1df954dc21853",
@@ -119,6 +203,20 @@
       "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ReloadZBDuosCashCup_BR"
     },
     {
+      "id": "814b52b9ab36aa",
+      "name": "Duos ZB Reload Cash Cup",
+      "region": "BR",
+      "format": "TRIO",
+      "mode": "RELOAD",
+      "zeroBuild": true,
+      "platform": "MULTI",
+      "start": "2026-12-13T07:00:00-05:00",
+      "end": "2026-12-13T09:30:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_ReloadZBDuosCashCup?round=S44_ReloadZBDuosCashCup_Event1Round1_BR",
+      "mapUrl": "https://fortnite.gg/?map=reload",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ReloadZBDuosCashCup_BR"
+    },
+    {
       "id": "8baaba98c672d1",
       "name": "Trios Cash Cup Battle Royale",
       "region": "BR",
@@ -128,6 +226,20 @@
       "platform": "MULTI",
       "start": "2026-12-13T08:00:00-05:00",
       "end": "2026-12-13T10:40:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_TriosCashCup?round=S44_TriosCashCup_Event1Round2_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_TriosCashCup_BR"
+    },
+    {
+      "id": "89795d00094df0",
+      "name": "Trios Cash Cup Battle Royale",
+      "region": "BR",
+      "format": "TRIO",
+      "mode": "BR",
+      "zeroBuild": false,
+      "platform": "MULTI",
+      "start": "2026-12-13T11:00:00-05:00",
+      "end": "2026-12-13T13:40:00-05:00",
       "sourceUrl": "https://www.fortnite.com/competitive/events/S44_TriosCashCup?round=S44_TriosCashCup_Event1Round2_BR",
       "mapUrl": "https://fortnite.gg/",
       "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_TriosCashCup_BR"
