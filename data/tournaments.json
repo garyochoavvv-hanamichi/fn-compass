@@ -1,53 +1,11 @@
 {
-  "updatedAt": "2026-12-11T01:32:20.733243+00:00",
+  "updatedAt": "2026-12-11T17:05:31.160387+00:00",
   "source": "Fortnite Competitive official schedule",
   "regionStatus": {
     "NAC": "fallback:0 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)",
-    "BR": "fallback:19 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)"
+    "BR": "fallback:16 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)"
   },
   "events": [
-    {
-      "id": "93a4d678f0e9aa",
-      "name": "Post Malone Icon Mobile Cup",
-      "region": "BR",
-      "format": "SOLO",
-      "mode": "BR",
-      "zeroBuild": false,
-      "platform": "MOBILE",
-      "start": "2026-12-10T10:00:00-05:00",
-      "end": "2026-12-10T11:15:00-05:00",
-      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_HotRanchCup_Mobile?round=S44_HotRanchCup_Mobile_BR",
-      "mapUrl": "https://fortnite.gg/",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_HotRanchCup_Mobile_BR"
-    },
-    {
-      "id": "abd7ad0e967c0f",
-      "name": "Post Malone Icon Cup Battle Royale",
-      "region": "BR",
-      "format": "DUO",
-      "mode": "BR",
-      "zeroBuild": false,
-      "platform": "MULTI",
-      "start": "2026-12-10T11:00:00-05:00",
-      "end": "2026-12-10T13:30:00-05:00",
-      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_HotRanchCup?round=S44_HotRanchCup_BR",
-      "mapUrl": "https://fortnite.gg/",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_HotRanchCup_BR"
-    },
-    {
-      "id": "ec72261293deed",
-      "name": "Post Malone Icon Cup Zero Build",
-      "region": "BR",
-      "format": "DUO",
-      "mode": "BR",
-      "zeroBuild": true,
-      "platform": "MULTI",
-      "start": "2026-12-10T11:00:00-05:00",
-      "end": "2026-12-10T13:30:00-05:00",
-      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_HotRanchCup_ZB?round=S44_HotRanchCup_ZB_BR",
-      "mapUrl": "https://fortnite.gg/",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_HotRanchCup_ZB_BR"
-    },
     {
       "id": "e14dc8e7c010c1",
       "name": "Arenas Fight Night",
