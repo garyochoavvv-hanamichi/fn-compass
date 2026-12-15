@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:43:29.113589+00:00",
+  "updatedAt": "2026-12-15T15:45:54.049087+00:00",
   "source": "Fortnite Tracker public event leaderboards",
   "events": {
     "b1df954dc21853": {
@@ -91,6 +91,22 @@
       "eventStart": "2026-12-13T08:00:00-05:00",
       "eventEnd": "2026-12-13T10:40:00-05:00",
       "updatedAt": "2026-12-13T13:52:04.335691+00:00",
+      "status": "empty",
+      "participants": null,
+      "trackerUpdated": null,
+      "cutoffs": [],
+      "rows": [],
+      "lastError": null
+    },
+    "19351e68b0775b": {
+      "eventId": "19351e68b0775b",
+      "name": "Duos Reload Ranked Cup Battle Royale",
+      "region": "BR",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_RankedCupReloadDuos_BR",
+      "window": "S44_RankedCupReloadDuos_Event2_BR",
+      "eventStart": "2026-12-15T08:00:00-05:00",
+      "eventEnd": "2026-12-15T11:00:00-05:00",
+      "updatedAt": "2026-12-15T15:45:54.049020+00:00",
       "status": "empty",
       "participants": null,
       "trackerUpdated": null,
