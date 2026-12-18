@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T01:41:16.625175+00:00",
+  "updatedAt": "2026-12-18T07:15:15.066395+00:00",
   "source": "Fortnite Competitive official schedule",
   "regionStatus": {
     "NAC": "fallback:0 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)",
-    "BR": "fallback:26 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)"
+    "BR": "fresh:8+recent:21"
   },
   "events": [
     {
@@ -35,6 +35,20 @@
       "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ReloadZBDuosCashCup_BR"
     },
     {
+      "id": "4c42587d90c583",
+      "name": "Chani Mobile Cup",
+      "region": "BR",
+      "format": "SOLO",
+      "mode": "BR",
+      "zeroBuild": false,
+      "platform": "MOBILE",
+      "start": "2026-12-18T09:00:00-05:00",
+      "end": "2026-12-18T10:15:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_ChaniCup_Mobile?round=S44_ChaniCup_Mobile_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ChaniCup_Mobile_BR"
+    },
+    {
       "id": "e38010c5d362d8",
       "name": "Arenas Fight Night",
       "region": "BR",
@@ -47,6 +61,34 @@
       "sourceUrl": "https://www.fortnite.com/competitive/events/S44_ArenaFightNight_Dec?round=S44_FightNight_Final2_BR",
       "mapUrl": "https://fortnite.gg/",
       "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ArenaFightNight_Dec_BR"
+    },
+    {
+      "id": "9c714751400edf",
+      "name": "Chani Cup Battle Royale",
+      "region": "BR",
+      "format": "DUO",
+      "mode": "BR",
+      "zeroBuild": false,
+      "platform": "MULTI",
+      "start": "2026-12-18T10:00:00-05:00",
+      "end": "2026-12-18T13:00:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_ChaniCup?round=S44_ChaniCup_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ChaniCup_BR"
+    },
+    {
+      "id": "d961cddd19cd15",
+      "name": "Chani Cup Zero Build",
+      "region": "BR",
+      "format": "DUO",
+      "mode": "BR",
+      "zeroBuild": true,
+      "platform": "MULTI",
+      "start": "2026-12-18T10:00:00-05:00",
+      "end": "2026-12-18T13:00:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_ChaniCup_ZB?round=S44_ChaniCup_ZB_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ChaniCup_ZB_BR"
     },
     {
       "id": "9fc0b62eabac6c",
