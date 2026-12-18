@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:46:02.115619+00:00",
+  "updatedAt": "2026-12-18T22:29:33.594627+00:00",
   "source": "Fortnite Tracker public event leaderboards",
   "events": {
     "93795bbe9cb109": {
@@ -138,13 +138,13 @@
       "window": "S44_ChaniCup_BR",
       "eventStart": "2026-12-18T11:00:00-05:00",
       "eventEnd": "2026-12-18T14:00:00-05:00",
-      "updatedAt": "2026-12-18T18:46:01.223189+00:00",
+      "updatedAt": "2026-12-18T22:29:30.443070+00:00",
       "status": "empty",
       "participants": null,
       "trackerUpdated": null,
       "cutoffs": [],
       "rows": [],
-      "lastError": "fresh: HTTPError: HTTP Error 401: Unauthorized"
+      "lastError": null
     },
     "e67ca58b0cf02b": {
       "eventId": "e67ca58b0cf02b",
@@ -154,13 +154,13 @@
       "window": "S44_ChaniCup_ZB_BR",
       "eventStart": "2026-12-18T11:00:00-05:00",
       "eventEnd": "2026-12-18T14:00:00-05:00",
-      "updatedAt": "2026-12-18T18:46:01.177724+00:00",
+      "updatedAt": "2026-12-18T22:29:31.002441+00:00",
       "status": "empty",
       "participants": null,
       "trackerUpdated": null,
       "cutoffs": [],
       "rows": [],
-      "lastError": "fresh: HTTPError: HTTP Error 401: Unauthorized"
+      "lastError": null
     },
     "93d60bc5e9ca04": {
       "eventId": "93d60bc5e9ca04",
@@ -177,6 +177,38 @@
       "cutoffs": [],
       "rows": [],
       "lastError": "fresh: HTTPError: HTTP Error 401: Unauthorized"
+    },
+    "f785bc788511ff": {
+      "eventId": "f785bc788511ff",
+      "name": "Arenas Fight Night",
+      "region": "BR",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ArenaFightNight_Dec_BR",
+      "window": "S44_FightNight_Final2_BR",
+      "eventStart": "2026-12-18T15:30:00-05:00",
+      "eventEnd": "2026-12-18T16:00:00-05:00",
+      "updatedAt": "2026-12-18T22:29:33.118086+00:00",
+      "status": "empty",
+      "participants": null,
+      "trackerUpdated": null,
+      "cutoffs": [],
+      "rows": [],
+      "lastError": null
+    },
+    "0928ea4aeec78b": {
+      "eventId": "0928ea4aeec78b",
+      "name": "Duos ZB Reload Cash Cup",
+      "region": "BR",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ReloadZBDuosCashCup_BR",
+      "window": "S44_ReloadZBDuosCashCup_Event1Round2_BR",
+      "eventStart": "2026-12-18T16:00:00-05:00",
+      "eventEnd": "2026-12-18T18:15:00-05:00",
+      "updatedAt": "2026-12-18T22:29:33.594559+00:00",
+      "status": "empty",
+      "participants": null,
+      "trackerUpdated": null,
+      "cutoffs": [],
+      "rows": [],
+      "lastError": null
     }
   }
 }
