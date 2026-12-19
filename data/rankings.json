@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:29:33.594627+00:00",
+  "updatedAt": "2026-12-19T01:35:38.719167+00:00",
   "source": "Fortnite Tracker public event leaderboards",
   "events": {
     "93795bbe9cb109": {
@@ -202,13 +202,13 @@
       "window": "S44_ReloadZBDuosCashCup_Event1Round2_BR",
       "eventStart": "2026-12-18T16:00:00-05:00",
       "eventEnd": "2026-12-18T18:15:00-05:00",
-      "updatedAt": "2026-12-18T22:29:33.594559+00:00",
+      "updatedAt": "2026-12-19T01:35:38.718984+00:00",
       "status": "empty",
       "participants": null,
       "trackerUpdated": null,
       "cutoffs": [],
       "rows": [],
-      "lastError": null
+      "lastError": "fresh: HTTPError: HTTP Error 401: Unauthorized"
     }
   }
 }
