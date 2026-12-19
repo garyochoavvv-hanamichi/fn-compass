@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:57:05.472403+00:00",
+  "updatedAt": "2026-12-19T13:00:09.619894+00:00",
   "source": "Fortnite Tracker public event leaderboards",
   "events": {
     "93795bbe9cb109": {
@@ -209,6 +209,54 @@
       "cutoffs": [],
       "rows": [],
       "lastError": "fresh: HTTPError: HTTP Error 401: Unauthorized"
+    },
+    "6896483e85dbb9": {
+      "eventId": "6896483e85dbb9",
+      "name": "Santa Peter Mobile Cup",
+      "region": "BR",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_SantaPeterCup_Mobile_BR",
+      "window": "S44_SantaPeterCup_Mobile_BR",
+      "eventStart": "2026-12-19T07:00:00-05:00",
+      "eventEnd": "2026-12-19T08:15:00-05:00",
+      "updatedAt": "2026-12-19T13:00:06.537784+00:00",
+      "status": "empty",
+      "participants": null,
+      "trackerUpdated": null,
+      "cutoffs": [],
+      "rows": [],
+      "lastError": null
+    },
+    "bffea04b260914": {
+      "eventId": "bffea04b260914",
+      "name": "Santa Peter Cup Battle Royale",
+      "region": "BR",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_SantaPeterCup_BR",
+      "window": "S44_SantaPeterCup_BR",
+      "eventStart": "2026-12-19T08:00:00-05:00",
+      "eventEnd": "2026-12-19T11:00:00-05:00",
+      "updatedAt": "2026-12-19T13:00:06.843836+00:00",
+      "status": "empty",
+      "participants": null,
+      "trackerUpdated": null,
+      "cutoffs": [],
+      "rows": [],
+      "lastError": null
+    },
+    "000637a0edbc21": {
+      "eventId": "000637a0edbc21",
+      "name": "Santa Peter Cup Zero Build",
+      "region": "BR",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_SantaPeterCup_ZB_BR",
+      "window": "S44_SantaPeterCup_ZB_BR",
+      "eventStart": "2026-12-19T08:00:00-05:00",
+      "eventEnd": "2026-12-19T11:00:00-05:00",
+      "updatedAt": "2026-12-19T13:00:09.619816+00:00",
+      "status": "empty",
+      "participants": null,
+      "trackerUpdated": null,
+      "cutoffs": [],
+      "rows": [],
+      "lastError": null
     }
   }
 }
