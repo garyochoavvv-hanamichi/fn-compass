@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:40:12.288444+00:00",
+  "updatedAt": "2026-12-20T21:56:37.844196+00:00",
   "source": "Fortnite Tracker public event leaderboards",
   "events": {
     "93795bbe9cb109": {
@@ -298,13 +298,29 @@
       "window": "S44_TriosCashCup_Event2Round2_BR",
       "eventStart": "2026-12-20T11:00:00-05:00",
       "eventEnd": "2026-12-20T13:40:00-05:00",
-      "updatedAt": "2026-12-20T18:40:12.288370+00:00",
+      "updatedAt": "2026-12-20T21:56:37.096133+00:00",
       "status": "empty",
       "participants": null,
       "trackerUpdated": null,
       "cutoffs": [],
       "rows": [],
-      "lastError": null
+      "lastError": "fresh: HTTPError: HTTP Error 401: Unauthorized"
+    },
+    "ea49065e960d51": {
+      "eventId": "ea49065e960d51",
+      "name": "Trios Cash Cup Battle Royale",
+      "region": "BR",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_TriosCashCup_BR",
+      "window": "S44_TriosCashCup_Event2Round2_BR",
+      "eventStart": "2026-12-20T16:00:00-05:00",
+      "eventEnd": "2026-12-20T18:40:00-05:00",
+      "updatedAt": "2026-12-20T21:56:37.843975+00:00",
+      "status": "empty",
+      "participants": null,
+      "trackerUpdated": null,
+      "cutoffs": [],
+      "rows": [],
+      "lastError": "fresh: HTTPError: HTTP Error 401: Unauthorized"
     }
   }
 }
