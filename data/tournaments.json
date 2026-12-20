@@ -1,39 +1,11 @@
 {
-  "updatedAt": "2026-12-20T02:05:52.824401+00:00",
+  "updatedAt": "2026-12-20T07:59:06.707957+00:00",
   "source": "Fortnite Competitive official schedule",
   "regionStatus": {
     "NAC": "fallback:0 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)",
-    "BR": "fallback:27 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)"
+    "BR": "fallback:25 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)"
   },
   "events": [
-    {
-      "id": "bffea04b260914",
-      "name": "Santa Peter Cup Battle Royale",
-      "region": "BR",
-      "format": "TRIO",
-      "mode": "BR",
-      "zeroBuild": false,
-      "platform": "MULTI",
-      "start": "2026-12-19T08:00:00-05:00",
-      "end": "2026-12-19T11:00:00-05:00",
-      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_SantaPeterCup?round=S44_SantaPeterCup_BR",
-      "mapUrl": "https://fortnite.gg/",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_SantaPeterCup_BR"
-    },
-    {
-      "id": "000637a0edbc21",
-      "name": "Santa Peter Cup Zero Build",
-      "region": "BR",
-      "format": "TRIO",
-      "mode": "BR",
-      "zeroBuild": true,
-      "platform": "MULTI",
-      "start": "2026-12-19T08:00:00-05:00",
-      "end": "2026-12-19T11:00:00-05:00",
-      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_SantaPeterCup_ZB?round=S44_SantaPeterCup_ZB_BR",
-      "mapUrl": "https://fortnite.gg/",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_SantaPeterCup_ZB_BR"
-    },
     {
       "id": "cd445c8ff094a0",
       "name": "Trios Cash Cup Battle Royale",
