@@ -1,25 +1,11 @@
 {
-  "updatedAt": "2026-12-21T07:05:24.859860+00:00",
+  "updatedAt": "2026-12-21T16:49:32.499547+00:00",
   "source": "Fortnite Competitive official schedule",
   "regionStatus": {
     "NAC": "fallback:0 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)",
-    "BR": "fresh:8+recent:16"
+    "BR": "fallback:23 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)"
   },
   "events": [
-    {
-      "id": "ea49065e960d51",
-      "name": "Trios Cash Cup Battle Royale",
-      "region": "BR",
-      "format": "TRIO",
-      "mode": "BR",
-      "zeroBuild": false,
-      "platform": "MULTI",
-      "start": "2026-12-20T16:00:00-05:00",
-      "end": "2026-12-20T18:40:00-05:00",
-      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_TriosCashCup?round=S44_TriosCashCup_Event2Round2_BR",
-      "mapUrl": "https://fortnite.gg/",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_TriosCashCup_BR"
-    },
     {
       "id": "03a97272688861",
       "name": "Solo Ranked Cup Zero Build",

@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-21T07:05:24.860468+00:00",
+  "updatedAt": "2026-12-21T16:49:32.500619+00:00",
   "source": "Fortnite Tracker public event leaderboards",
   "events": {
-    "93795bbe9cb109": {
-      "eventId": "93795bbe9cb109",
-      "name": "Arenas Fight Night",
-      "region": "BR",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ArenaFightNight_Dec_BR",
-      "window": "S44_FightNight_Final2_BR",
-      "eventStart": "2026-12-18T07:30:00-05:00",
-      "eventEnd": "2026-12-18T08:00:00-05:00",
-      "updatedAt": "2026-12-18T14:00:19.433382+00:00",
-      "status": "empty",
-      "participants": null,
-      "trackerUpdated": null,
-      "cutoffs": [],
-      "rows": [],
-      "lastError": null
-    },
     "5bddd180391a20": {
       "eventId": "5bddd180391a20",
       "name": "Duos ZB Reload Cash Cup",
