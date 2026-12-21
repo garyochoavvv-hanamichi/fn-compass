@@ -1,53 +1,11 @@
 {
-  "updatedAt": "2026-12-21T00:58:51.097549+00:00",
+  "updatedAt": "2026-12-21T07:05:24.859860+00:00",
   "source": "Fortnite Competitive official schedule",
   "regionStatus": {
     "NAC": "fallback:0 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)",
-    "BR": "fallback:25 (proxy S39_RankedCupDuos: 0 parsed | proxy S42_RankedCupSolo: 0 parsed | proxy S36_RankedCupTrios: 0 parsed | proxy S39_ReloadEliteSeriesFinal: 0 parsed)"
+    "BR": "fresh:8+recent:16"
   },
   "events": [
-    {
-      "id": "cd445c8ff094a0",
-      "name": "Trios Cash Cup Battle Royale",
-      "region": "BR",
-      "format": "TRIO",
-      "mode": "BR",
-      "zeroBuild": false,
-      "platform": "MULTI",
-      "start": "2026-12-20T08:00:00-05:00",
-      "end": "2026-12-20T10:40:00-05:00",
-      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_TriosCashCup?round=S44_TriosCashCup_Event2Round2_BR",
-      "mapUrl": "https://fortnite.gg/",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_TriosCashCup_BR"
-    },
-    {
-      "id": "886f1272d7ad53",
-      "name": "Trios Cash Cup Battle Royale",
-      "region": "BR",
-      "format": "TRIO",
-      "mode": "BR",
-      "zeroBuild": false,
-      "platform": "MULTI",
-      "start": "2026-12-20T10:00:00-05:00",
-      "end": "2026-12-20T12:40:00-05:00",
-      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_TriosCashCup?round=S44_TriosCashCup_Event2Round2_BR",
-      "mapUrl": "https://fortnite.gg/",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_TriosCashCup_BR"
-    },
-    {
-      "id": "01f32f0d456973",
-      "name": "Trios Cash Cup Battle Royale",
-      "region": "BR",
-      "format": "TRIO",
-      "mode": "BR",
-      "zeroBuild": false,
-      "platform": "MULTI",
-      "start": "2026-12-20T11:00:00-05:00",
-      "end": "2026-12-20T13:40:00-05:00",
-      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_TriosCashCup?round=S44_TriosCashCup_Event2Round2_BR",
-      "mapUrl": "https://fortnite.gg/",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_TriosCashCup_BR"
-    },
     {
       "id": "ea49065e960d51",
       "name": "Trios Cash Cup Battle Royale",
@@ -355,6 +313,34 @@
       "sourceUrl": "https://www.fortnite.com/competitive/events/S44_ReloadDuosPRCup?round=S44_ReloadDuosPRCup_Event1_BR",
       "mapUrl": "https://fortnite.gg/?map=reload",
       "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ReloadDuosPRCup_BR"
+    },
+    {
+      "id": "de7328a5b26da1",
+      "name": "Arenas Circuit",
+      "region": "BR",
+      "format": "TRIO",
+      "mode": "BR",
+      "zeroBuild": false,
+      "platform": "MULTI",
+      "start": "2027-01-09T08:00:00-05:00",
+      "end": "2027-01-09T10:00:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_ArenasCircuit?round=S44_ArenasCircuit1_Qualifier1_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ArenasCircuit_BR"
+    },
+    {
+      "id": "9b39e9a2e6226c",
+      "name": "Trios Ranked Cup Zero Build",
+      "region": "BR",
+      "format": "TRIO",
+      "mode": "BR",
+      "zeroBuild": true,
+      "platform": "MULTI",
+      "start": "2027-01-09T08:00:00-05:00",
+      "end": "2027-01-09T11:00:00-05:00",
+      "sourceUrl": "https://www.fortnite.com/competitive/events/S44_RankedCupTrios_ZB?round=S44_RankedCupTrios_ZB_Event1_BR",
+      "mapUrl": "https://fortnite.gg/",
+      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_RankedCupTrios_ZB_BR"
     }
   ]
 }
