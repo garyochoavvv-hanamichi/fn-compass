@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-21T23:18:09.221333+00:00",
+  "updatedAt": "2026-12-22T03:59:03.970781+00:00",
   "source": "Fortnite Tracker public event leaderboards",
   "events": {
-    "0928ea4aeec78b": {
-      "eventId": "0928ea4aeec78b",
-      "name": "Duos ZB Reload Cash Cup",
-      "region": "BR",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_ReloadZBDuosCashCup_BR",
-      "window": "S44_ReloadZBDuosCashCup_Event1Round2_BR",
-      "eventStart": "2026-12-18T16:00:00-05:00",
-      "eventEnd": "2026-12-18T18:15:00-05:00",
-      "updatedAt": "2026-12-19T01:35:38.718984+00:00",
-      "status": "empty",
-      "participants": null,
-      "trackerUpdated": null,
-      "cutoffs": [],
-      "rows": [],
-      "lastError": "fresh: HTTPError: HTTP Error 401: Unauthorized"
-    },
     "6896483e85dbb9": {
       "eventId": "6896483e85dbb9",
       "name": "Santa Peter Mobile Cup",
