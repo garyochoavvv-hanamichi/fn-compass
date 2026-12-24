@@ -1,22 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:00:44.514249+00:00",
+  "updatedAt": "2026-12-24T02:24:42.642168+00:00",
   "source": "Fortnite Tracker public event leaderboards",
-  "events": {
-    "ea49065e960d51": {
-      "eventId": "ea49065e960d51",
-      "name": "Trios Cash Cup Battle Royale",
-      "region": "BR",
-      "trackerUrl": "https://fortnitetracker.com/events/epicgames_S44_TriosCashCup_BR",
-      "window": "S44_TriosCashCup_Event2Round2_BR",
-      "eventStart": "2026-12-20T16:00:00-05:00",
-      "eventEnd": "2026-12-20T18:40:00-05:00",
-      "updatedAt": "2026-12-21T00:58:55.775890+00:00",
-      "status": "empty",
-      "participants": null,
-      "trackerUpdated": null,
-      "cutoffs": [],
-      "rows": [],
-      "lastError": null
-    }
-  }
+  "events": {}
 }
